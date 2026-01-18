@@ -1,4 +1,14 @@
-## Hi there 👋
+## YKI-539 READMEプロフィール最終更新日 2026/01/18 20:14  
+こんにちはーYKI-539です  
+基本的に地震・気象関連のwebアプリを開発していきたいと思います！  
+一応Scratchでも活動をしています。  
+Scratchでの活動内容はGithubで作ったwebアプリの制作状況・東方関連等を投稿していきます！
+  
+## 📢お知らせ 2026/01/18  
+Scratchでも活動していますが限界を感じたためGithubを中心に活動していきます…  
+  
+## 📈統計情報  
+どうやって表示させれるのかわかりません
 
 <!--
 **YKI-539/YKI-539** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
